@@ -6,8 +6,8 @@ const shop = {
   shortName: "Weed Land",
   address: "4 Rue Victor Mariotte",
   locality: "52000 Chaumont, France",
-  phoneDisplay: "+33 6 52 01 82 25",
-  phoneHref: "tel:+33652018225",
+  phoneDisplay: "+33 6 19 91 20 27",
+  phoneHref: "tel:+33619912027",
   websiteLabel: "okiweed.com",
   websiteUrl: "https://www.okiweed.com",
   catalogUrl: "https://www.okiweed.com/collections/all",
@@ -38,7 +38,7 @@ const quickFacts = [
   {
     kicker: "Contact",
     title: "Un numero direct pour la boutique",
-    text: "Le telephone repertorie pour Weed Land est le +33 6 52 01 82 25.",
+    text: "Le telephone repertorie pour Weed Land est le +33 6 19 91 20 27.",
     actionLabel: "Appeler",
     actionHref: shop.phoneHref,
   },
@@ -132,7 +132,7 @@ const faqItems = [
   },
   {
     question: "Comment contacter la boutique ?",
-    answer: "Le numero repertorie pour la boutique est le +33 6 52 01 82 25.",
+    answer: "Le numero repertorie pour la boutique est le +33 6 19 91 20 27.",
   },
   {
     question: "Ou consulter le catalogue en ligne ?",
