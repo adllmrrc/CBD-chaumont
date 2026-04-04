@@ -1,0 +1,17 @@
+{
+  "name": "Weed Land - CBD Chaumont",
+  "short_name": "Weed Land",
+  "description": "Adresse, telephone, photos reelles et acces rapide a Weed Land a Chaumont.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#11100e",
+  "theme_color": "#11100e",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
