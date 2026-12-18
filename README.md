@@ -1,4 +1,16 @@
-# CBD Chaumont - Weed Land : Site vitrine
+<div align="center">
+
+<sub>ADLLMRRC / RETAIL / WEB DESIGN</sub>
+
+# CBD Chaumont
+
+**Une vitrine digitale centrée sur les informations pratiques et une navigation fluide.**
+
+`React · Vite · Framer Motion`
+
+</div>
+
+---
 
 Production-ready React storefront for `CBD Chaumont - Weed Land`.
 
